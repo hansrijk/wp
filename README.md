@@ -12,8 +12,9 @@ Maak een nieuwe map en plaats daarin het bestand
 Open de map in een terminal (zoals PowerShell / CMD)
 
 ## Stap 4:
-Voer dit commando uit in de terminal: "docker compose up - d"
+Voer dit commando uit in de terminal: "docker compose up -d"
 
 ## Stap 5:
 
 Ga naar http://localhost:8090/ en installeer WordPress
+
